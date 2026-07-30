@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 4: Mediación, Liderazgo de Crisis y Consolidación de Equipos</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --background: #f8fafc;
+            --text: #1e293b;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 850px;
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 40px;
+            box-sizing: border-box;
+        }
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        h1 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 0;
+        }
+        #lesson-counter {
+            font-size: 0.9rem;
+            font-weight: 600;
+            background: #eff6ff;
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+        .lesson-content h2 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-top: 0;
+        }
+        .lesson-content p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .lesson-content ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            line-height: 1.5;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid var(--border);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+        th {
+            background-color: #f1f5f9;
+            color: var(--primary);
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+        button:hover:not(:disabled) {
+            background-color: var(--secondary);
+        }
+        button:disabled {
+            background-color: var(--border);
+            cursor: not-allowed;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Módulo 4: Mediación, Liderazgo de Crisis y Consolidación</h1>
+        <div id="lesson-counter">Lección 1 de 12</div>
+    </header>
+
+    <div id="lesson-container" class="lesson-content">
+        <!-- El contenido de las lecciones se inyecta dinámicamente vía JavaScript -->
+    </div>
+
+    <div class="navigation">
+        <button id="prev-btn" onclick="changeLesson(-1)" disabled>Anterior</button>
+        <button id="next-btn" onclick="changeLesson(1)">Siguiente</button>
+    </div>
+</div>
+
+<script>
+    const lessons = [
+        {
+            title: "Lección 1: El Directivo como Mediador y Facilitador Interno",
+            content: `
+                <h2>Intervención neutral en disputas entre colaboradores</h2>
+                <p>Cuando los desacuerdos entre colaboradores escalan más allá de la negociación directa entre pares, el directivo debe asumir un rol de mediador interno. A diferencia de la toma de decisiones jerárquica donde se impone una solución, el mediador actúa como un tercero neutral que facilita el diálogo, restablece canales de comunicación obstruidos y guía a las partes en conflicto hacia un acuerdo autónomo, sostenible y respetuoso de las políticas corporativas.</p>
+                <p>Los principios rectores que definen y regulan esta función mediadora comprenden los siguientes aspectos clave:</p>
+                <ul>
+                    <li><strong>Neutralidad institucional:</strong> Mantener una absoluta imparcialidad respecto a los contendientes, evitando sesgos de afinidad o favoritismo jerárquico.</li>
+                    <li><strong>Confidencialidad controlada:</strong> Garantizar un espacio seguro donde los colaboradores puedan expresar sus frustraciones sin temor a represalias operativas.</li>
+                    <li><strong>Autonomía en el pacto:</strong> Fomentar que sean los propios implicados quienes diseñen y validen la solución definitiva al desacuerdo.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rol Directivo</th>
+                            <th>Enfoque de Autoridad Directa</th>
+                            <th>Enfoque de Mediación Interna</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mecánica de resolución</td>
+                            <td>Impone una sentencia vertical obligatoria</td>
+                            <td>Facilita el entendimiento mutuo y el consenso</td>
+                        </tr>
+                        <tr>
+                            <td>Compromiso resultante</td>
+                            <td>Bajo sentido de autoría en el equipo</td>
+                            <td>Alto grado de responsabilidad en el cumplimiento</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>En conclusión, dominar la mediación interna dota al líder de una herramienta de alta precisión para restaurar la armonía operativa sin erosionar la autonomía ni la motivación de sus equipos de trabajo.</p>
+            `
+        },
+        {
+            title: "Lección 2: Técnicas de Mediación y Manejo de la Escalada",
+            content: `
+                <h2>Desactivando la escalada de tensiones en el entorno laboral</h2>
+                <p>Los conflictos no resueltos tienden a escalar de manera predecible, pasando de simples diferencias de criterio a ataques personales, polarización de bandos y una ruptura total del clima de trabajo. El mediador directivo debe poseer la capacidad técnica para identificar el estadio de escalada en el que se encuentra la disputa y aplicar intervenciones precisas que reduzcan la carga emocional antes de intentar cualquier acuerdo lógico.</p>
+                <p>Las tácticas metodológicas para gestionar y desescalar disputas complejas incluyen:</p>
+                <ul>
+                    <li><strong>Sesiones privadas previas (*Caucuses*):</strong> Entrevistarse por separado con cada parte para calmar las emociones y sincerar intereses ocultos.</li>
+                    <li><strong>Redefinición del lenguaje agresivo:</strong> Traducir acusaciones personales en requerimientos operativos neutrales durante las sesiones conjuntas.</li>
+                    <li><strong>Establecimiento de reglas de interacción:</strong> Prohibir interrupciones y ataques verbales para garantizar un entorno de escucha respetuosa.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Estadio del Conflicto</th>
+                            <th>Manifestación Operativa</th>
+                            <th>Intervención Mediadora Recomendada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Disputa inicial</td>
+                            <td>Diferencias de criterios en procesos</td>
+                            <td>Debate estructurado y revisión de objetivos</td>
+                        </tr>
+                        <tr>
+                            <td>Polarización severa</td>
+                            <td>Ataques personales y formación de bandos</td>
+                            <td>Sesiones privadas (*Caucuses*) y mediación estricta</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Intervenir oportunamente en la escalada del conflicto previene daños estructurales severos en la cohesión y el rendimiento de los equipos corporativos.</p>
+            `
+        },
+        {
+            title: "Lección 3: Gestión de Crisis y Decisiones Bajo Presión Extrema",
+            content: `
+                <h2>Protocolos de actuación rápida ante imprevistos corporativos</h2>
+                <p>Las situaciones de crisis se caracterizan por una extrema presión temporal, ambigüedad informativa y un riesgo elevado de pérdida financiera o reputacional. En estos escenarios críticos, los procesos analíticos lentos colapsan, exigiendo del liderazgo la activación inmediata de protocolos de respuesta rápida que garanticen la continuidad operativa y la protección de los intereses fundamentales de la organización.</p>
+                <p>Los componentes clave que estructuran una gestión de crisis eficaz comprenden:</p>
+                <ul>
+                    <li><strong>Comités de crisis dedicados:</strong> Activar un equipo multidisciplinario con autoridad delegada para tomar decisiones urgentes sin burocracia.</li>
+                    <li><strong>Jerarquización de prioridades:</strong> Proteger primero la seguridad física de las personas, seguido de la integridad legal y la estabilidad financiera.</li>
+                    <li><strong>Plan de comunicación unificada:</strong> Centralizar los mensajes informativos hacia el interior de la empresa y los stakeholders externos.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dimensión Operativa</th>
+                            <th>Entorno Cotidiano Estable</th>
+                            <th>Entorno de Crisis Extrema</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Velocidad de decisión</td>
+                            <td>Deliberativa y basada en comités formales</td>
+                            <td>Ágil, descentralizada y bajo protocolos previos</td>
+                        </tr>
+                        <tr>
+                            <td>Canales informativos</td>
+                            <td>Transparentes y transversales</td>
+                            <td>Centralizados bajo un único portavoz oficial</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Una dirección preparada para la crisis transforma la volatilidad del entorno en una prueba superada de resiliencia y madurez institucional corporativa.</p>
+            `
+        },
+        {
+            title: "Lección 4: Liderazgo Resiliente y Comunicación de Crisis",
+            content: `
+                <h2>Proyectando estabilidad y transparencia ante la incertidumbre</h2>
+                <p>El liderazgo resiliente se manifiesta con mayor fuerza durante los momentos de adversidad severa. Los equipos de trabajo observan constantemente las reacciones emocionales y verbales de sus directivos para calibrar el nivel de amenaza real. Por ello, proyectar ecuanimidad, firmeza y una comunicación transparente resulta indispensable para mantener la cohesión interna y evitar el pánico colectivo en la organización.</p>
+                <p>Las prácticas directivas fundamentales para comunicar con éxito en situaciones de crisis comprenden:</p>
+                <ul>
+                    <li><strong>Transparencia basada en hechos:</strong> Reconocer la gravedad de la situación sin especulaciones, aportando únicamente información verificada.</li>
+                    <li><strong>Mensajes de certidumbre parcial:</strong> Explicar con claridad qué medidas inmediatas se están tomando para estabilizar el escenario actual.</li>
+                    <li><strong>Disponibilidad y cercanía ejecutiva:</strong> Mantener canales abiertos de escucha y soporte para los colaboradores afectados por la contingencia.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Enfoque Comunicativo Defectuoso</th>
+                            <th>Enfoque Resiliente Efectivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ocultar información para evitar alarmas</td>
+                            <td>Informar con veracidad y plan de acción claro</td>
+                        </tr>
+                        <tr>
+                            <td>Mensajes contradictorios desde mandos medios</td>
+                            <td>Discurso unificado y directrices centralizadas</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Consolidar un liderazgo resiliente fortalece la confianza institucional, permitiendo que la empresa supere los momentos más difíciles con un equipo unido y comprometido.</p>
+            `
+        },
+        {
+            title: "Lección 5: Manejo de Personalidades Difíciles en la Empresa",
+            content: `
+                <h2>Estrategias de abordaje para perfiles complejos y disruptivos</h2>
+                <p>En cualquier estructura corporativa es habitual interactuar con perfiles de personalidad complejos que dificultan la colaboración, generan tensiones recurrentes o boicotean los consensos grupales (ej. perfiles narcisistas, hipercríticos, pasivo-agresivos o resistentes crónicos al cambio). El directivo debe aprender a diagnosticar estos comportamientos sin caer en descalificaciones personales, aplicando límites claros y enfoques conductuales específicos.</p>
+                <p>Las directrices recomendadas para abordar eficazmente estas personalidades disruptivas comprenden:</p>
+                <ul>
+                    <li><strong>Enfoque estricto en conductas medibles:</strong> Confrontar las acciones observables y sus impactos operativos, evitando interpretaciones psicológicas subjetivas.</li>
+                    <li><strong>Establecimiento de límites normativos:</strong> Delimitar con absoluta claridad las consecuencias del incumplimiento de las normas de convivencia corporativa.</li>
+                    <li><strong>Aprovechamiento de competencias técnicas:</strong> Canalizar los perfiles difíciles hacia tareas individuales de alta exigencia donde su impacto en el clima de equipo sea menor.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Perfil Complejo</th>
+                            <th>Conducta Disruptiva Habitual</th>
+                            <th>Estrategia Directiva de Abordaje</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Pasivo-agresivo</td>
+                            <td>Resistencia oculta y sabotaje silencioso de acuerdos</td>
+                            <td>Exigir compromisos públicos y plazos verificables</td>
+                        </tr>
+                        <tr>
+                            <td>Hipercrítico destructivo</td>
+                            <td>Desacreditación constante de propuestas ajenas</td>
+                            <td>Requerir alternativas constructivas ante cada objeción</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Gestionar adecuadamente las personalidades difíciles protege la salud del equipo de trabajo y evita que dinámicas tóxicas paralicen los objetivos estratégicos de la empresa.</p>
+            `
+        },
+        {
+            title: "Lección 6: Acompañamiento en Procesos de Transformación Organizacional",
+            content: `
+                <h2>Superando la resistencia al cambio mediante la empatía y la estructura</h2>
+                <p>Los procesos de transformación profunda —como fusiones, reestructuraciones tecnológicas o rediseños de modelos de negocio— generan de manera natural profundas resistencias emocionales y operativas en los colaboradores. El miedo a la obsolescencia, la pérdida de estatus o la incertidumbre sobre el rol futuro provocan conflictos latentes que pueden frustrar el éxito de la estrategia si el liderazgo no gestiona adecuadamente la transición.</p>
+                <p>Las fases clave para acompañar con éxito a la organización en procesos de cambio comprenden:</p>
+                <ul>
+                    <li><strong>Comunicación anticipada del "Por qué":</strong> Explicar con absoluta transparencia las razones estratégicas que hacen inevitable la transformación.</li>
+                    <li><strong>Capacitación y soporte continuo:</strong> Proveer las herramientas y el entrenamiento necesario para que el personal adapte sus competencias con seguridad.</li>
+                    <li><strong>Creación de embajadores internos:</strong> Involucrar a líderes influyentes de la organización para que impulsen el cambio desde las bases operativas.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Etapa de Transformación</th>
+                            <th>Reacción Emocional Común</th>
+                            <th>Acción Directiva Requerida</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Anuncio inicial</td>
+                            <td>Negación, miedo e incertidumbre generalizada</td>
+                            <td>Claridad en el propósito y espacios de escucha</td>
+                        </tr>
+                        <tr>
+                            <td>Implementación operativa</td>
+                            <td>Resistencia al esfuerzo y frustración técnica</td>
+                            <td>Capacitación intensiva y soporte continuo</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Acompañar con empatía y rigor metodológico transforma la resistencia al cambio en un motor de renovación y aprendizaje continuo para toda la compañía.</p>
+            `
+        },
+        {
+            title: "Lección 7: Cultura Post-Conflicto y Clima Laboral de Confianza",
+            content: `
+                <h2>Restaurando la cohesión y consolidando espacios seguros para el disenso</h2>
+                <p>Tras la resolución de una crisis o un conflicto grave, la labor directiva no concluye con la firma del acuerdo; es necesario gestionar activamente la etapa post-conflicto. Esta fase busca sanar las fricciones residuales, reconstruir los vínculos de confianza interpersonal y consolidar un clima laboral que fomente la seguridad psicológica, permitiendo que los colaboradores expresen sus desacuerdos de forma constructiva sin temor a represalias.</p>
+                <p>Las prácticas recomendadas para consolidar una cultura post-conflicto saludable incluyen:</p>
+                <ul>
+                    <li><strong>Sesiones de cierre y reconciliación:</strong> Propiciar espacios informales o moderados donde las partes validen la normalización de la relación profesional.</li>
+                    <li><strong>Reconocimiento del esfuerzo colaborativo:</strong> Destacar públicamente la madurez demostrada al alcanzar acuerdos complejos en beneficio de la empresa.</li>
+                    <li><strong>Evaluación del clima de confianza:</strong> Implementar sondeos periódicos para medir la percepción de seguridad psicológica en los diferentes departamentos.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dimensión Cultural</th>
+                            <th>Entorno Post-Conflicto Débil</th>
+                            <th>Entorno Post-Conflicto Consolidado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gestión de errores</td>
+                            <td>Culpa y temor a sanciones arbitrarias</td>
+                            <td>Aprendizaje compartido y mejora continua</td>
+                        </tr>
+                        <tr>
+                            <td>Expresión del disenso</td>
+                            <td>Silencio defensivo y complacencia fingida</td>
+                            <td>Discusión abierta respaldada por seguridad psicológica</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Cultivar una sólida cultura post-conflicto convierte los tropiezos operativos en oportunidades invaluables para fortalecer la resiliencia y la cohesión de los equipos directivos.</p>
+            `
+        },
+        {
+            title: "Lección 8: Políticas Internas de Resolución de Conflictos",
+            content: `
+                <h2>Institucionalización de marcos normativos para la prevención</h2>
+                <p>Para evitar que las disputas interpersonales y departamentales escalen de manera descontrolada, las organizaciones maduras establecen políticas internas formales de resolución de conflictos. Estas normativas proveen un procedimiento claro, transparente y accesible para que cualquier colaborador pueda reportar desacuerdos, solicitar mediación o activar protocolos de arbitraje interno bajo garantías de confidencialidad.</p>
+                <p>Los componentes esenciales que debe integrar una política corporativa de resolución de conflictos comprenden:</p>
+                <ul>
+                    <li><strong>Rutas de escalamiento claras:</strong> Definir los pasos sucesivos desde el diálogo directo entre pares hasta la intervención de mediadores profesionales internos.</li>
+                    <li><strong>Garantías de protección (*Whistleblowing*):</strong> Asegurar inmunidad operativa y jurídica frente a represalias para quienes reporten conductas tóxicas.</li>
+                    <li><strong>Capacitación corporativa obligatoria:</strong> Entrenar periódicamente a los mandos medios en técnicas básicas de negociación y escucha activa.</li>
+                </ul>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fase del Protocolo Interno</th>
+                            <th>Instancia Responsable</th>
+                            <th>Objetivo del Proceso</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Nivel 1: Diálogo directo</td>
+                            <td>Colaboradores implicados</td>
+                            <td>Resolver la disputa mediante comunicación asertiva</td>
+                        </tr>
+                        <tr>
+                            <td>Nivel 2: Mediación formal</td>
+                            <td>Departamento de Recursos Humanos / Mediador</td>
+                            <td>Facilitar un acuerdo consensuado y vinculante</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Institucionalizar políticas claras de resolución dota a la empresa de un sistema inmune robusto frente a la conflictividad disfuncional y las demandas laborales.</p>
+            `
+        },
+        {
+            title: "Lección 9: Liderazgo Transformacional y Empoderamiento de Equipos",
+            content: `
+                <h2>Construyendo autonomía y compromiso mediante la visión compartida</h2>
+                <p>El liderazgo transformacional representa el enfoque más avanzado para consolidar equipos de alto rendimiento capaces de autorregular sus tensiones y tomar decisiones descentralizadas con eficacia. Al inspirar a los colaboradores a través de una visión corporativa atractiva y fomentar el empoderamiento (*empowerment*), el directivo trasciende el control burocrático tradicional para convertirse en un mentor estratégico del talento.</p>
+                <p>Los pilares operativos que sustentan este modelo de liderazgo integrador comprenden:</p>
+                <ul>
+                    <li><strong>Estimulación intelectual:</strong> Retar constantemente a los equipos a cuestionar los procesos obsoletos y proponer soluciones creativas e innovadoras.</li>
+                    <li><strong>Consideración individualizada:</strong> Atender las necesidades de desarrollo y bienestar emocional específicas de cada colaborador en la estructura.</li>
+                    <li><strong>Delegación con responsabilidad:</strong> Otorgar autonomía operativa real acompañada de métricas claras de rendimiento y rendición de cuentas.</li>
+                </table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Enfoque de Liderazgo</th>
+                            <th>Mecánica de Control</th>
+                            <th>Impacto en el Equipo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Liderazgo Transaccional</td>
+                            <td>Basado en incentivos económicos y supervisión estricta</td>
+                            <td>Cumplimiento normativo básico sin iniciativa extra</td>
+                        </tr>
+                        <tr>
+                            <td>Liderazgo Transformacional</td>
+                            <td>Basado en inspiración, valores y visión compartida</td>
+                            <td>Alto compromiso, autonomía y creatividad estratégica</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Empoderar a los equipos mediante el liderazgo transformacional asegura una organización flexible, motivada y altamente capacitada para resolver sus propios conflictos operativos.</p>
+            `
+        },
+        {
+            title: "Lección 10: Auditoría Post-Decisión y Mejora Continua Directiva",
+            content: `
+                <h2>Evaluando el impacto real de las elecciones estratégicas implementadas</h2>
+                <p>El ciclo directivo de toma de decisiones, negociación y resolución de conflictos se completa de manera rigurosa mediante la auditoría post-decisión (análisis *Post-Mortem*). Esta práctica consiste en evaluar de forma sistemática los resultados reales obtenidos tras la implementación de un acuerdo o estrategia, comparándolos con las previsiones iniciales para identificar aciertos, desviaciones y lecciones aprendidas.</p>
+                <p>Las pautas metodológicas para ejecutar una auditoría directiva objetiva incluyen:</p>
+                <ul>
+                    <li><strong>Desvinculación emocional del juicio:</strong> Analizar los datos de rendimiento sin buscar culpables individuales, enfocándose en la mejora del proceso.</li>
+                    <li><strong>Contrastación de métricas de éxito:</strong> Verificar si los indicadores clave de rendimiento (KPI) establecidos inicialmente se cumplieron en los plazos previstos.</li>
+                    <li><strong>Actualización de modelos mentales:</strong> Incorporar los aprendizajes obtenidos a los manuales operativos y guías de decisión de la compañía.</li>
+                </table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fase de la Auditoría</th>
+                            <th>Pregunta Analítica Clave</th>
+                            <th>Entregable Institucional</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Evaluación de resultados</td>
+                            <td>¿El acuerdo resolvió el problema estructural previsto?</td>
+                            <td>Informe de desviaciones y métricas reales</td>
+                        </tr>
+                        <tr>
+                            <td>Retroalimentación de procesos</td>
+                            <td>¿Qué sesgos o fallos detectamos en la negociación?</td>
+                            <td>Actualización de protocolos directivos internos</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Realizar auditorías post-decisión de manera sistemática dota a la alta dirección de una capacidad evolutiva permanente, optimizando el rendimiento estratégico de la empresa.</p>
+            `
+        },
+        {
+            title: "Lección 11: Ética Directiva y Gobernanza en la Resolución de Disputas",
+            content: `
+                <h2>Integridad, equidad y responsabilidad fiduciaria en la alta dirección</h2>
+                <p>La resolución de conflictos y la toma de decisiones directivas no pueden desvincularse de un marco ético sólido y transparente. Las decisiones tomadas bajo presión o en contextos de negociación compleja deben respetar rigurosamente los principios de equidad, legalidad y responsabilidad fiduciaria hacia todos los stakeholders de la organización, evitando el beneficio personal a costa de los intereses corporativos.</p>
+                <p>Los criterios éticos fundamentales que regulan la actuación de los líderes ejecutivos comprenden:</p>
+                <ul>
+                    <li><strong>Transparencia en los acuerdos:</strong> Rechazar pactos ocultos o prácticas de opacidad que comprometan la legalidad o la reputación institucional.</li>
+                    <li><strong>Equidad en la distribución de valor:</strong> Asegurar que las soluciones negociadas respeten los derechos y la dignidad de todas las partes involucradas.</li>
+                    <li><strong>Responsabilidad social corporativa:</strong> Ponderar el impacto socioambiental y comunitario de las decisiones estratégicas adoptadas por la empresa.</li>
+                </table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dimensión Ética</th>
+                            <th>Enfoque Puramente Utilitario</th>
+                            <th>Enfoque de Gobernanza Íntegra</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Criterio de decisión</td>
+                            <td>Maximizar el beneficio financiero a corto plazo</td>
+                            <td>Equilibrar rentabilidad con ética y legalidad</td>
+                        </tr>
+                        <tr>
+                            <td>Gestión de conflictos</td>
+                            <td>Imponer condiciones mediante el poder jerárquico</td>
+                            <td>Buscar acuerdos justos basados en criterios objetivos</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Mantener una conducta ética inquebrantable consolida la autoridad moral del directivo y asegura la sostenibilidad y el prestigio a largo plazo de la organización.</p>
+            `
+        },
+        {
+            title: "Lección 12: Consolidación Final y Visión Integral del Liderazgo Directivo",
+            content: `
+                <h2>Sintetizando las competencias de decisión, negociación y resolución</h2>
+                <p>Este módulo final consolida el recorrido formativo del curso integrando las tres competencias troncales del liderazgo directivo contemporáneo: la toma de decisiones estratégicas bajo incertidumbre, la negociación basada en intereses y la mediación experta de conflictos organizacionales. El éxito directivo en el siglo XXI exige un equilibrio armónico entre el rigor analítico, la inteligencia emocional y la capacidad de construir una cultura de colaboración sostenible.</p>
+                <p>Los aprendizajes nucleares que definen el perfil del directivo integral comprenden:</p>
+                <ul>
+                    <li><strong>Pensamiento sistémico:</strong> Comprender que cada decisión, conflicto o negociación forma parte de una red interconectada de procesos organizacionales.</li>
+                    <li><strong>Agilidad adaptativa:</strong> Ajustar con flexibilidad el estilo de liderazgo según las condiciones cambiantes del entorno y la criticidad de los problemas.</li>
+                    <li><strong>Compromiso con el desarrollo humano:</strong> Fomentar entornos de trabajo seguros, transparentes y orientados al crecimiento conjunto del talento.</li>
+                </table>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Competencia Directiva</th>
+                            <th>Propósito Fundamental del Módulo</th>
+                            <th>Impacto en la Organización</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Toma de Decisiones</td>
+                            <td>Analizar riesgos y mitigar sesgos cognitivos</td>
+                            <td>Estrategias robustas y orientadas a resultados</td>
+                        </tr>
+                        <tr>
+                            <td>Resolución y Negociación</td>
+                            <td>Transformar conflictos en acuerdos de valor</td>
+                            <td>Equipos alineados y relaciones comerciales duraderas</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Consolidar esta visión integral dota al líder de las herramientas definitivas para guiar a sus organizaciones hacia la excelencia, la competitividad sostenible y el éxito duradero.</p>
+            `
+        }
+    ];
+
+    let currentLesson = 0;
+
+    function renderLesson() {
+        const container = document.getElementById('lesson-container');
+        const counter = document.getElementById('lesson-counter');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+
+        container.innerHTML = lessons[currentLesson].content;
+        counter.innerText = `Lección ${currentLesson + 1} de ${lessons.length}`;
+
+        prevBtn.disabled = currentLesson === 0;
+        nextBtn.disabled = currentLesson === lessons.length - 1;
+        
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function changeLesson(direction) {
+        currentLesson += direction;
+        if (currentLesson < 0) currentLesson = 0;
+        if (currentLesson >= lessons.length) currentLesson = lessons.length - 1;
+        renderLesson();
+    }
+
+    // Inicializar la primera lección al cargar
+    window.onload = renderLesson;
+</script>
+
+</body>
+</html>
